@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-05 03:16:41 UTC",
+  "last_updated": "2026-12-08 07:23:27 UTC",
   "signal_date": "2026-11-30",
-  "latest_price_date": "2026-12-04",
+  "latest_price_date": "2026-12-07",
   "universe_size": 217,
   "usd_to_sar": 3.75,
   "spy": {
-    "price": 728.08,
-    "ma200": 732.42,
+    "price": 721.14,
+    "ma200": 732.61,
     "above_ma200": false,
-    "percent_diff": -0.59
+    "percent_diff": -1.57
   },
   "strategy": {
     "name": "9-1 Month Momentum",
@@ -21,181 +21,181 @@
       "rank": 1,
       "ticker": "PANW",
       "momentum_pct": 151.97,
-      "price_usd": 466.61
+      "price_usd": 455.14
     },
     {
       "rank": 2,
       "ticker": "CRWD",
       "momentum_pct": 141.02,
-      "price_usd": 267.31
+      "price_usd": 245.47
     },
     {
       "rank": 3,
       "ticker": "AMD",
       "momentum_pct": 110.28,
-      "price_usd": 451.14
+      "price_usd": 428.69
     },
     {
       "rank": 4,
       "ticker": "MU",
       "momentum_pct": 104.44,
-      "price_usd": 727.08
+      "price_usd": 678.12
     },
     {
       "rank": 5,
       "ticker": "CRL",
       "momentum_pct": 100.95,
-      "price_usd": 363.49
+      "price_usd": 344.0
     },
     {
       "rank": 6,
       "ticker": "FTNT",
       "momentum_pct": 76.73,
-      "price_usd": 178.25
+      "price_usd": 168.39
     },
     {
       "rank": 7,
       "ticker": "RVTY",
       "momentum_pct": 75.95,
-      "price_usd": 157.53
+      "price_usd": 157.26
     },
     {
       "rank": 8,
       "ticker": "NTAP",
       "momentum_pct": 66.98,
-      "price_usd": 172.42
+      "price_usd": 172.51
     },
     {
       "rank": 9,
       "ticker": "BBY",
       "momentum_pct": 63.88,
-      "price_usd": 105.61
+      "price_usd": 102.68
     },
     {
       "rank": 10,
       "ticker": "EL",
       "momentum_pct": 61.82,
-      "price_usd": 114.03
+      "price_usd": 113.44
     },
     {
       "rank": 11,
       "ticker": "SWKS",
       "momentum_pct": 60.34,
-      "price_usd": 81.69
+      "price_usd": 78.2
     },
     {
       "rank": 12,
       "ticker": "A",
       "momentum_pct": 59.56,
-      "price_usd": 184.37
+      "price_usd": 184.95
     },
     {
       "rank": 13,
       "ticker": "WAT",
       "momentum_pct": 58.13,
-      "price_usd": 486.44
+      "price_usd": 481.65
     },
     {
       "rank": 14,
       "ticker": "ZBRA",
       "momentum_pct": 57.67,
-      "price_usd": 332.15
+      "price_usd": 325.83
     },
     {
       "rank": 15,
       "ticker": "NUE",
       "momentum_pct": 53.83,
-      "price_usd": 274.16
+      "price_usd": 266.56
     },
     {
       "rank": 16,
       "ticker": "LLY",
       "momentum_pct": 52.26,
-      "price_usd": 1424.07
+      "price_usd": 1428.54
     },
     {
       "rank": 17,
       "ticker": "URI",
       "momentum_pct": 49.03,
-      "price_usd": 1137.73
+      "price_usd": 1135.06
     },
     {
       "rank": 18,
       "ticker": "TXN",
       "momentum_pct": 48.73,
-      "price_usd": 282.19
+      "price_usd": 274.31
     },
     {
       "rank": 19,
       "ticker": "ANET",
       "momentum_pct": 48.34,
-      "price_usd": 196.05
+      "price_usd": 191.2
     },
     {
       "rank": 20,
       "ticker": "WST",
       "momentum_pct": 48.23,
-      "price_usd": 366.83
+      "price_usd": 373.77
     },
     {
       "rank": 21,
       "ticker": "MAS",
       "momentum_pct": 44.95,
-      "price_usd": 87.93
+      "price_usd": 85.7
     },
     {
       "rank": 22,
       "ticker": "TGT",
       "momentum_pct": 44.52,
-      "price_usd": 176.84
+      "price_usd": 178.7
     },
     {
       "rank": 23,
       "ticker": "STX",
       "momentum_pct": 44.08,
-      "price_usd": 543.12
+      "price_usd": 509.63
     },
     {
       "rank": 24,
       "ticker": "CDW",
       "momentum_pct": 42.63,
-      "price_usd": 183.99
+      "price_usd": 184.04
     },
     {
       "rank": 25,
       "ticker": "BIIB",
       "momentum_pct": 42.31,
-      "price_usd": 301.54
+      "price_usd": 294.99
     },
     {
       "rank": 26,
       "ticker": "TMO",
       "momentum_pct": 40.2,
-      "price_usd": 705.92
+      "price_usd": 709.34
     },
     {
       "rank": 27,
       "ticker": "AAPL",
       "momentum_pct": 39.84,
-      "price_usd": 345.87
+      "price_usd": 349.46
     },
     {
       "rank": 28,
       "ticker": "LH",
       "momentum_pct": 39.79,
-      "price_usd": 381.83
+      "price_usd": 384.33
     },
     {
       "rank": 29,
       "ticker": "EXPD",
       "momentum_pct": 39.76,
-      "price_usd": 206.97
+      "price_usd": 207.56
     },
     {
       "rank": 30,
       "ticker": "BDX",
       "momentum_pct": 39.67,
-      "price_usd": 217.58
+      "price_usd": 219.91
     }
   ]
 }
