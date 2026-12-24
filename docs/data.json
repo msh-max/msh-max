@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-23 01:56:22 UTC",
+  "last_updated": "2026-12-24 02:10:58 UTC",
   "signal_date": "2026-11-30",
-  "latest_price_date": "2026-12-22",
+  "latest_price_date": "2026-12-23",
   "universe_size": 217,
   "usd_to_sar": 3.75,
   "spy": {
-    "price": 731.48,
-    "ma200": 731.88,
+    "price": 728.7,
+    "ma200": 732.17,
     "above_ma200": false,
-    "percent_diff": -0.05
+    "percent_diff": -0.47
   },
   "strategy": {
     "name": "9-1 Month Momentum",
